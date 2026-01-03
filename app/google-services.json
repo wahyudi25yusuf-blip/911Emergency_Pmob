@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "23745033508",
+    "project_id": "emergency-6d5fa",
+    "storage_bucket": "emergency-6d5fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:23745033508:android:9c00a2a98c5957477a2fb1",
+        "android_client_info": {
+          "package_name": "com.wahyudin209.a911emergency"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLGRnH8BceXAjUTOUXoS31LhD_cmfwWow"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
